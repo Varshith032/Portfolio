@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanka Leela Varshith | AI & ML Student Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (Script version for light/regular/bold/fill) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark-mode"> <!-- Default to dark mode for AI/Tech aesthetic -->
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="gradient-text">Varshith</span>.AI
+            </a>
+            
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link btn-contact">Contact</a>
+                
+                <button id="theme-toggle" class="icon-toggle" aria-label="Toggle Dark Mode">
+                    <i class="ph ph-sun" id="theme-icon"></i>
+                </button>
+            </div>
+
+            <!-- Hamburger menu for mobile -->
+            <button class="mobile-menu-btn" aria-label="Open Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay">
+        <div class="mobile-nav-links">
+            <button class="close-menu-btn" aria-label="Close Menu">
+                <i class="ph ph-x"></i>
+            </button>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#education" class="mobile-link">Education</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <button id="mobile-theme-toggle" class="mobile-link theme-text">
+                Switch to Light Mode
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="section hero-section">
+        <div class="hero-content reveal">
+            <div class="hero-badge">AI & ML Enthusiast</div>
+            <h1 class="hero-title">
+                Building AI Tools That <br>
+                <span class="gradient-text">Turn Ideas Into Reality.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Hi, I'm Lanka Leela Varshith. Aspiring Full-Stack AI Developer passionate about creative automation and intelligent systems.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    View My Work <i class="ph ph-arrow-right"></i>
+                </a>
+                <div class="social-links">
+                    <a href="https://github.com/Varshith032" target="_blank" aria-label="GitHub" class="social-icon">
+                        <i class="ph ph-github-logo"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/leela-varshith-lanka-643973371/" target="_blank" aria-label="LinkedIn" class="social-icon">
+                        <i class="ph ph-linkedin-logo"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decorative background elements -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section bg-secondary">
+        <div class="container reveal">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a passionate Computer Science Engineering student with a strong interest in Artificial Intelligence and creative automation. My goal is to bridge the gap between complex AI models and accessible, user-friendly applications.</p>
+                    <p>I enjoy taking on challenging projects that require a deep understanding of data, logic, and design to create impactful solutions.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="ph ph-brain icon-lg text-primary"></i>
+                            <div>
+                                <h4>AI Development</h4>
+                                <span>Building tools utilizing Generative AI</span>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <i class="ph ph-code icon-lg text-primary"></i>
+                            <div>
+                                <h4>Full-Stack Aspirant</h4>
+                                <span>Seamlessly integrating AI with modern UIs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="glass-card profile-card">
+                        <div class="profile-header">
+                            <div class="profile-avatar">
+                                <i class="ph ph-user-circle"></i>
+                            </div>
+                            <div class="profile-info">
+                                <h3>Lanka Leela Varshith</h3>
+                                <p>AI & ML Student</p>
+                            </div>
+                        </div>
+                        <div class="profile-details">
+                            <div class="detail-row">
+                                <i class="ph ph-envelope"></i>
+                                <a href="mailto:varshithlanka47@gmail.com">varshithlanka47@gmail.com</a>
+                            </div>
+                            <div class="detail-row">
+                                <i class="ph ph-phone"></i>
+                                <span>+91 9346782915</span>
+                            </div>
+                            <div class="detail-row">
+                                <i class="ph ph-map-pin"></i>
+                                <span>Andhra Pradesh, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container reveal">
+            <div class="section-header">
+                <h2>Technical Arsenal</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Skill Category 1 -->
+                <div class="skill-category glass-card">
+                    <div class="category-icon text-primary">
+                        <i class="ph ph-terminal-window"></i>
+                    </div>
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Java</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-category glass-card">
+                    <div class="category-icon text-primary">
+                        <i class="ph ph-wrench"></i>
+                    </div>
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Visual Studio</span>
+                        <span class="tag">Jupyter Notebook</span>
+                        <span class="tag">Google Colab</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3 -->
+                <div class="skill-category glass-card">
+                    <div class="category-icon text-primary">
+                        <i class="ph ph-browsers"></i>
+                    </div>
+                    <h3>Web Tech</h3>
+                    <div class="skill-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section bg-secondary">
+        <div class="container reveal">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="divider"></div>
+                <p class="section-desc">A selection of my recent work focusing on AI automation and software development.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-img resume-bg">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Varshith032" target="_blank" class="btn btn-sm btn-icon"><i class="ph ph-github-logo"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge">Featured</div>
+                        <h3>My Resume Portfolio</h3>
+                        <p>A modern, highly responsive personal portfolio website showcasing my projects, skills, and certifications. Built with semantic HTML, vanilla CSS (including CSS variables for dynamic dark/light mode theming), and vanilla JavaScript for interactive UI enhancements and smooth scroll animations.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3 (Flexbox/Grid/Variables)</span>
+                            <span>Vanilla JS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Achievements -->
+    <section id="education" class="section timeline-section">
+        <div class="container reveal">
+            <div class="two-column-layout">
+                
+                <!-- Education Timeline -->
+                <div class="timeline-column">
+                    <div class="section-header align-left">
+                        <h2>Education</h2>
+                        <div class="divider"></div>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card p-4">
+                                <span class="timeline-date">Current</span>
+                                <h3>B.Tech in Computer Science & Engineering (AI & ML)</h3>
+                                <h4>Raghu Engineering College</h4>
+                                <p class="gpa">GPA: 8.2</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content glass-card p-4">
+                                <span class="timeline-date">Completed</span>
+                                <h3>Diploma in Computer Engineering</h3>
+                                <h4>MBTS Government Polytechnic College</h4>
+                                <p class="gpa">Percentage: 76.43%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div id="achievements" class="achievements-column">
+                    <div class="section-header align-left">
+                        <h2>Achievements</h2>
+                        <div class="divider"></div>
+                    </div>
+
+                    <div class="achievements-list">
+                        <div class="achievement-card glass-card">
+                            <div class="achievement-icon">
+                                <i class="ph ph-trophy"></i>
+                            </div>
+                            <div class="achievement-details">
+                                <h3>Smart India Hackathon 2025</h3>
+                                <span>National Level Participant</span>
+                            </div>
+                        </div>
+
+                        <div class="achievement-card glass-card">
+                            <div class="achievement-icon">
+                                <i class="ph ph-code"></i>
+                            </div>
+                            <div class="achievement-details">
+                                <h3>GEEKATHON 2025</h3>
+                                <span>Participant – GeeksforGeeks</span>
+                                <a href="https://github.com/Varshith032/certifications/blob/main/certifications/Geekthon%20participation.pdf" target="_blank" class="cert-link mt-2"><i class="ph ph-certificate"></i> View Certificate</a>
+                            </div>
+                        </div>
+
+                        <div class="achievement-card glass-card">
+                            <div class="achievement-icon">
+                                <i class="ph ph-coffee"></i>
+                            </div>
+                            <div class="achievement-details">
+                                <h3>Programming in Java</h3>
+                                <span>NPTEL Certification</span>
+                                <a href="https://github.com/Varshith032/certifications/blob/main/certifications/Programming%20In%20Java%20nptel.pdf" target="_blank" class="cert-link mt-2"><i class="ph ph-certificate"></i> View Certificate</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section bg-secondary">
+        <div class="container reveal">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Have an idea to spin up or looking for collaboration? Let's connect.</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info glass-card" style="grid-column: 1 / -1; max-width: 600px; margin: 0 auto; text-align: center;">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me directly or connect on social platforms.</p>
+                    
+                    <div class="contact-links mt-4" style="justify-content: center; display: flex; flex-direction: column; align-items: center;">
+                        <a href="mailto:varshithlanka47@gmail.com" class="contact-link">
+                            <div class="contact-icon"><i class="ph ph-envelope"></i></div>
+                            <span>varshithlanka47@gmail.com</span>
+                        </a>
+                    </div>
+                    
+                    <div class="social-links mt-5" style="justify-content: center;">
+                        <a href="https://github.com/Varshith032" target="_blank" class="social-btn"><i class="ph ph-github-logo"></i></a>
+                        <a href="https://www.linkedin.com/in/leela-varshith-lanka-643973371/" target="_blank" class="social-btn"><i class="ph ph-linkedin-logo"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="gradient-text h3">Varshith</span>.AI
+                </div>
+                <p>&copy; 2026 Lanka Leela Varshith. All rights reserved.</p>
+                <div class="footer-nav">
+                    <a href="#hero">Home</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
